@@ -11,7 +11,7 @@ I'm finishing an MSc in AI at the National College of Ireland, and I build secur
 
 **[Portfolio](https://sangamesh.is-a.dev/)** · [Résumé](https://sangamesh.is-a.dev/Sangamesh_Dandin_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/sangamesh-girish-dandin-553b45247/) · [Email](mailto:sangameshs2003@gmail.com)
 
-## Start with these
+## Featured projects
 
 All three demos run in your browser, with nothing to install.
 
@@ -24,9 +24,9 @@ All three demos run in your browser, with nothing to install.
 </a>
 </p>
 
-I tested seven simple rules against machine learning. XGBoost won on simulated attacks, but the rules caught more of the labelled takeovers (9 of 16, against 4), so **the rules went live and the model did not**. Built with React, FastAPI, Postgres and Redis.
+I tested seven simple rules against machine learning on 22.7 million synthesized login records. XGBoost won on simulated attacks, but the rules caught more of the labelled takeovers (9 of 16, against 4), so **the rules went live and the model did not**. Built with React, FastAPI, Postgres and Redis.
 
-**[Live demo](https://sangamesh.is-a.dev/KnownLogin/)** · [Case study](https://sangamesh.is-a.dev/work/knownlogin.html) · [Source](https://github.com/Sangamesh-dev/KnownLogin)
+**[Live demo](https://sangamesh.is-a.dev/KnownLogin/)** · [Case study](https://sangamesh.is-a.dev/work/knownlogin.html) · [Study](https://github.com/Sangamesh-dev/KnownLogin/blob/HEAD/docs/study.md) · [Source](https://github.com/Sangamesh-dev/KnownLogin)
 
 <br>
 
@@ -39,9 +39,9 @@ I tested seven simple rules against machine learning. XGBoost won on simulated a
 </a>
 </p>
 
-On my own 33-sample benchmark it called **no malicious file clean and raised no false alarms**. It detected 14 of the 17 malicious files and flagged the other 3 for review. Built in Python with no runtime dependencies.
+On my own 33-sample benchmark it called **no malicious file clean and raised no false alarms**. It detected 14 of the 17 malicious files and flagged the other 3 for review because it could not analyse them. Built in Python with no runtime dependencies.
 
-**[Live demo](https://sangamesh.is-a.dev/loaderlens/)** · [Case study](https://sangamesh.is-a.dev/work/loaderlens.html) · [Source](https://github.com/Sangamesh-dev/loaderlens)
+**[Live demo](https://sangamesh.is-a.dev/loaderlens/)** · [Case study](https://sangamesh.is-a.dev/work/loaderlens.html) · [Benchmark](https://github.com/Sangamesh-dev/loaderlens/blob/HEAD/bench/RESULTS.md) · [Source](https://github.com/Sangamesh-dev/loaderlens)
 
 <br>
 
@@ -56,7 +56,7 @@ On my own 33-sample benchmark it called **no malicious file clean and raised no 
 
 It works through 3.3 million honeypot sessions and shows the evidence for every link. I checked 50 pieces of that evidence by hand and **47 held up**. My target was 48, so the README says it missed. Built with Python and DuckDB.
 
-**[Live demo](https://sangamesh.is-a.dev/threatloom/)** · [Case study](https://sangamesh.is-a.dev/work/threatloom.html) · [Source](https://github.com/Sangamesh-dev/threatloom)
+**[Live demo](https://sangamesh.is-a.dev/threatloom/)** · [Case study](https://sangamesh.is-a.dev/work/threatloom.html) · [Evaluation](https://github.com/Sangamesh-dev/threatloom/blob/HEAD/docs/EVALUATION.md) · [Source](https://github.com/Sangamesh-dev/threatloom)
 
 <br>
 
@@ -64,7 +64,7 @@ It works through 3.3 million honeypot sessions and shows the evidence for every 
 
 **Finding Active Directory attack paths with graph neural networks.** Can a model trained on synthetic networks find attack paths in one it has never seen? Submitted in December 2026 and waiting for evaluation, so the code isn't public yet. [Read the overview](https://sangamesh.is-a.dev/work/ad-attack-paths.html)
 
-## More builds
+## Other projects
 
 | Project | What it does |
 | :-- | :-- |
@@ -75,7 +75,7 @@ It works through 3.3 million honeypot sessions and shows the evidence for every 
 
 [See all 13 projects](https://sangamesh.is-a.dev/#projects)
 
-## Tools I use
+## Technical stack
 
 <p>
 <picture>
@@ -88,16 +88,9 @@ It works through 3.3 million honeypot sessions and shows the evidence for every 
 
 **Security:** threat modelling, detection rules, static analysis, MITRE ATT&CK, Burp Suite, Nmap, Wireshark, BloodHound
 
-## Also
+## Research and credentials
 
 - **Published:** [AlertSphere](https://doi.org/10.1109/ICAMIDA64673.2025.11209472), an IEEE conference paper on disaster alerts (ICAMIDA 2025)
 - **Wrote:** [Prompt injection is the new SQL injection](https://dev.to/sangamesh_dandin/prompt-injection-is-the-new-sql-injection-heres-the-system-we-built-to-stop-it-3cg8) on dev.to
 - **Bug bounty:** [n0xvector](https://bugcrowd.com/n0xvector) on Bugcrowd
 - **Studying for:** PNPT, a practical penetration testing certification from TCM Security
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sangamesh-dev/Sangamesh-dev/output/github-contribution-grid-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/Sangamesh-dev/Sangamesh-dev/output/github-contribution-grid-snake.svg" width="100%" alt="A snake eating my GitHub contribution graph">
-</picture>
